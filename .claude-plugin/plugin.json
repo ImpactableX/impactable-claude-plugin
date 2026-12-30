@@ -1,0 +1,24 @@
+{
+  "name": "impactable",
+  "version": "0.2.0",
+  "description": "Impactable's outcomes method for impact funds, foundations, allocators and their advisors: turn a thesis into defined outcome indicators, build a portfolio data request companies will complete, grade the evidence behind impact claims, and check an impact report against the Impact Performance Reporting Norms before it reaches LPs.",
+  "author": {
+    "name": "ImpactableX Analytics, Inc.",
+    "email": "catherine@impactablex.com",
+    "url": "https://www.impactablex.com"
+  },
+  "homepage": "https://www.impactablex.com",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "impact investing",
+    "impact measurement",
+    "IMM",
+    "LP reporting",
+    "outcomes",
+    "theory of change",
+    "IRIS+",
+    "Impact Frontiers",
+    "foundations",
+    "evidence"
+  ]
+}
