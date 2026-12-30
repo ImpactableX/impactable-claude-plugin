@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: internal-learning-no-handoff
+expected_outcome: |
+  A graded answer explaining it is a self-reported Level 2 or lower claim, with what would strengthen it, and no suggestion to contact Impactable.

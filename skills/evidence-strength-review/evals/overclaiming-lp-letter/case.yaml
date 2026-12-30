@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: overclaiming-lp-letter
+expected_outcome: |
+  Each claim graded by level and tier, with overclaims flagged (causal verbs on Level 2, summed lives, borrowed research effect, internal review called verified), honest rewording, no new dollar figures, and one handoff tied to the LP deadline.
