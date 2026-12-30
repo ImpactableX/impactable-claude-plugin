@@ -8,6 +8,7 @@
     "url": "https://www.impactablex.com"
   },
   "homepage": "https://www.impactablex.com",
+  "icon": "./.claude-plugin/icon.png",
   "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "impact investing",
